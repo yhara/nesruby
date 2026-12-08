@@ -66,6 +66,6 @@ Huge thanks to http://shiru.untergrund.net/articles/programming_nes_games_in_c.h
   (via https://github.com/jmk/cc65-nes-examples/ )
 and mruby/c
 
-## Lisence
+## License
 
 MIT
